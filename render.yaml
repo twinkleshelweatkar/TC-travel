@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: tc-travel
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: BASE_URL
+        value: https://tc-travel.onrender.com
+      - key: DB_PATH
+        value: ./data/tc-travel.sqlite

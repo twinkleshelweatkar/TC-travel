@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" role="img" aria-label="TC Travel Logo">
+  <defs>
+    <linearGradient id="tcGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D95D39"/>
+      <stop offset="100%" stop-color="#F2C17A"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,4)">
+    <rect width="40" height="40" rx="12" fill="rgba(251,249,245,0.14)" stroke="rgba(251,249,245,0.28)" stroke-width="1"/>
+    <path d="M29 12.2 A12 12 0 1 0 29 27.8" fill="none" stroke="url(#tcGradL)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M13 15.5 H26.5 M19.75 15.5 V29.5" fill="none" stroke="#FBF9F5" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27.5 11 L34.5 9 L31.2 15.2 L29.6 12.8 Z" fill="#F2C17A"/>
+  </g>
+  <text x="54" y="29" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="23" font-weight="800" letter-spacing="0.06em" fill="#FBF9F5">TC</text>
+  <circle cx="92" cy="24" r="2.6" fill="#D95D39"/>
+  <text x="101" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.22em" fill="#F2C17A">TRAVEL</text>
+</svg>

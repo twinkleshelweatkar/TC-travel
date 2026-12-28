@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 48" role="img" aria-label="TC Travel Logo">
+  <defs>
+    <linearGradient id="tcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D95D39"/>
+      <stop offset="55%" stop-color="#F29E4C"/>
+      <stop offset="100%" stop-color="#0B7A75"/>
+    </linearGradient>
+    <linearGradient id="tcInk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09212E"/>
+      <stop offset="100%" stop-color="#0F3C4C"/>
+    </linearGradient>
+  </defs>
+  <!-- Compass-Arc C & Winged T Emblem -->
+  <g transform="translate(4,4)">
+    <rect width="40" height="40" rx="12" fill="url(#tcInk)"/>
+    <!-- Stylized C Horizon Orbit -->
+    <path d="M29 12.2 A12 12 0 1 0 29 27.8" fill="none" stroke="url(#tcGrad)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Stylized T Anchor / Compass Stem -->
+    <path d="M13 15.5 H26.5 M19.75 15.5 V29.5" fill="none" stroke="#FBF9F5" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crisp Jet / North Glint -->
+    <path d="M27.5 11 L34.5 9 L31.2 15.2 L29.6 12.8 Z" fill="#F29E4C"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="54" y="29" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="23" font-weight="800" letter-spacing="0.06em" fill="#09212E">TC</text>
+  <circle cx="92" cy="24" r="2.6" fill="#D95D39"/>
+  <text x="101" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.22em" fill="#0B7A75">TRAVEL</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="kSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E284D"/>
+      <stop offset="42%" stop-color="#6F4A73"/>
+      <stop offset="76%" stop-color="#E58B7B"/>
+      <stop offset="100%" stop-color="#FCD5A7"/>
+    </linearGradient>
+    <radialGradient id="lantern" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE6A8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#kSky)"/>
+  <!-- Moon -->
+  <circle cx="960" cy="180" r="64" fill="#FFF4DE" opacity="0.88"/>
+  <!-- Soft Hills -->
+  <path d="M0 540 Q320 420 680 480 T1280 450 L1280 720 L0 720 Z" fill="#2A2438"/>
+  <path d="M0 590 Q420 480 860 540 T1280 510 L1280 720 L0 720 Z" fill="#1B1927"/>
+  <!-- Yasaka Pagoda Silhouette -->
+  <g transform="translate(690,145)" fill="#181322">
+    <!-- Spire -->
+    <rect x="68" y="0" width="8" height="65"/>
+    <rect x="60" y="18" width="24" height="4"/>
+    <rect x="56" y="34" width="32" height="4"/>
+    <!-- 5 Roof Tiers -->
+    <path d="M32 68 Q72 52 112 68 L138 92 Q72 82 6 92 Z"/>
+    <rect x="38" y="90" width="68" height="36" fill="#241B30"/>
+    <path d="M22 126 Q72 108 122 126 L154 152 Q72 140 -10 152 Z"/>
+    <rect x="30" y="150" width="84" height="42" fill="#241B30"/>
+    <path d="M12 192 Q72 172 132 192 L170 220 Q72 206 -26 220 Z"/>
+    <rect x="20" y="218" width="104" height="46" fill="#241B30"/>
+    <path d="M0 264 Q72 242 144 264 L188 296 Q72 280 -44 296 Z"/>
+    <rect x="10" y="294" width="124" height="58" fill="#241B30"/>
+    <!-- Warm interior glow windows -->
+    <rect x="62" y="100" width="20" height="16" fill="#F8B96B" opacity="0.7"/>
+    <rect x="58" y="162" width="28" height="18" fill="#F8B96B" opacity="0.65"/>
+    <rect x="52" y="232" width="40" height="22" fill="#F8B96B" opacity="0.6"/>
+  </g>
+  <!-- Machiya street perspective -->
+  <polygon points="0,720 510,515 760,515 1280,720" fill="#2E2433"/>
+  <polygon points="280,720 580,515 690,515 990,720" fill="#3D3143"/>
+  <!-- Left & Right Wooden Houses -->
+  <polygon points="0,280 420,440 420,565 0,720" fill="#17121E"/>
+  <polygon points="1280,260 880,440 880,565 1280,720" fill="#17121E"/>
+  <!-- Warm Glowing Lanterns -->
+  <g>
+    <circle cx="240" cy="495" r="56" fill="url(#lantern)"/>
+    <ellipse cx="240" cy="495" rx="14" ry="20" fill="#FFB35C"/>
+    <circle cx="385" cy="490" r="38" fill="url(#lantern)"/>
+    <ellipse cx="385" cy="490" rx="10" ry="15" fill="#FF9A56"/>
+    <circle cx="945" cy="485" r="42" fill="url(#lantern)"/>
+    <ellipse cx="945" cy="485" rx="11" ry="16" fill="#FFB35C"/>
+    <circle cx="1095" cy="505" r="62" fill="url(#lantern)"/>
+    <ellipse cx="1095" cy="505" rx="15" ry="22" fill="#FF9452"/>
+  </g>
+  <!-- Sakura & Maple Blossom Canopy -->
+  <g opacity="0.92">
+    <circle cx="140" cy="140" r="105" fill="#E36D7E" opacity="0.55"/>
+    <circle cx="260" cy="90" r="85" fill="#F7A7B2" opacity="0.55"/>
+    <circle cx="70" cy="240" r="90" fill="#C94E61" opacity="0.55"/>
+    <circle cx="1160" cy="120" r="110" fill="#DF5C56" opacity="0.48"/>
+    <circle cx="1080" cy="60" r="78" fill="#F8AC9E" opacity="0.45"/>
+  </g>
+  <!-- Drifting petals -->
+  <g fill="#FFD1DC" opacity="0.8">
+    <ellipse cx="420" cy="240" rx="5" ry="3" transform="rotate(28 420 240)"/>
+    <ellipse cx="540" cy="310" rx="4" ry="2.5" transform="rotate(-18 540 310)"/>
+    <ellipse cx="890" cy="285" rx="5" ry="3" transform="rotate(42 890 285)"/>
+    <ellipse cx="610" cy="190" rx="4" ry="2" transform="rotate(14 610 190)"/>
+    <ellipse cx="990" cy="340" rx="4" ry="2.5" transform="rotate(-35 990 340)"/>
+  </g>
+</svg>

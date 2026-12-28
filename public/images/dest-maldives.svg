@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="mSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7CA8"/>
+      <stop offset="46%" stop-color="#F29B7B"/>
+      <stop offset="76%" stop-color="#FBD3A4"/>
+      <stop offset="100%" stop-color="#FFF0D6"/>
+    </linearGradient>
+    <linearGradient id="mSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25B2B5"/>
+      <stop offset="45%" stop-color="#0B8C98"/>
+      <stop offset="100%" stop-color="#064F61"/>
+    </linearGradient>
+    <radialGradient id="mSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6D6"/>
+      <stop offset="100%" stop-color="#F49D6E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="390" fill="url(#mSky)"/>
+  <circle cx="640" cy="325" r="220" fill="url(#mSun)" opacity="0.85"/>
+  <circle cx="640" cy="335" r="68" fill="#FFF3CF"/>
+  <rect x="0" y="385" width="1280" height="335" fill="url(#mSea)"/>
+  <!-- Sun reflection shimmering -->
+  <g fill="#FFE6B3" opacity="0.52">
+    <rect x="570" y="398" width="140" height="5" rx="2.5"/>
+    <rect x="545" y="416" width="190" height="5" rx="2.5"/>
+    <rect x="595" y="438" width="90" height="4" rx="2"/>
+    <rect x="555" y="462" width="170" height="4" rx="2" opacity="0.6"/>
+    <rect x="580" y="492" width="120" height="4" rx="2" opacity="0.4"/>
+  </g>
+  <!-- Distant Palm Atoll -->
+  <ellipse cx="180" cy="388" rx="200" ry="20" fill="#F2DEC1"/>
+  <path d="M90 385 Q95 310 130 280" stroke="#4D3324" stroke-width="6" fill="none"/>
+  <g fill="#1F5947">
+    <path d="M130 280 Q80 260 55 295 Q95 280 130 280 Z"/>
+    <path d="M130 280 Q150 235 190 260 Q160 268 130 280 Z"/>
+    <path d="M130 280 Q180 270 205 305 Q165 292 130 280 Z"/>
+  </g>
+  <!-- Wooden Jetty Perspective -->
+  <polygon points="340,720 615,435 665,435 940,720" fill="#8C6242"/>
+  <polygon points="370,720 622,435 658,435 910,720" fill="#B58760"/>
+  <g stroke="#7A5236" stroke-width="2" opacity="0.55">
+    <line x1="590" y1="460" x2="690" y2="460"/>
+    <line x1="555" y1="495" x2="725" y2="495"/>
+    <line x1="510" y1="540" x2="770" y2="540"/>
+    <line x1="460" y1="595" x2="820" y2="595"/>
+    <line x1="400" y1="660" x2="880" y2="660"/>
+  </g>
+  <!-- Overwater Bungalow Left -->
+  <g transform="translate(215,345)">
+    <rect x="42" y="130" width="12" height="58" fill="#5E402B"/>
+    <rect x="175" y="130" width="12" height="58" fill="#5E402B"/>
+    <rect x="20" y="120" width="190" height="14" fill="#9E714C"/>
+    <rect x="38" y="68" width="154" height="54" fill="#FAF0E1"/>
+    <rect x="64" y="80" width="44" height="36" fill="#FFD185" opacity="0.9"/>
+    <rect x="122" y="80" width="44" height="36" fill="#2A5866" opacity="0.65"/>
+    <polygon points="0,72 115,0 230,72" fill="#8C5D3B"/>
+    <polygon points="10,72 115,10 220,72" fill="#A6744D"/>
+  </g>
+  <!-- Overwater Bungalow Right -->
+  <g transform="translate(835,348)">
+    <rect x="42" y="126" width="12" height="58" fill="#5E402B"/>
+    <rect x="175" y="126" width="12" height="58" fill="#5E402B"/>
+    <rect x="20" y="116" width="190" height="14" fill="#9E714C"/>
+    <rect x="38" y="66" width="154" height="52" fill="#FAF0E1"/>
+    <rect x="64" y="78" width="44" height="34" fill="#2A5866" opacity="0.65"/>
+    <rect x="122" y="78" width="44" height="34" fill="#FFD185" opacity="0.92"/>
+    <polygon points="0,70 115,0 230,70" fill="#8C5D3B"/>
+    <polygon points="10,70 115,10 220,70" fill="#A6744D"/>
+  </g>
+  <!-- Lagoon Coral Depth Rings -->
+  <ellipse cx="145" cy="590" rx="180" ry="38" fill="#32D0CB" opacity="0.22"/>
+  <ellipse cx="1115" cy="600" rx="190" ry="42" fill="#32D0CB" opacity="0.22"/>
+</svg>
